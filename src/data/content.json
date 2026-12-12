@@ -1,0 +1,20 @@
+{
+  "onboarding": [
+    { "icon": "sunny", "title": "Small steps, every day", "body": "Build habits that stick: reading, water, exercise, meditation, anything you want to do more consistently." },
+    { "icon": "flame", "title": "Keep the streak alive", "body": "Check off habits, track counts like pages or glasses, and watch your streaks and calendar fill up." },
+    { "icon": "notifications", "title": "Gentle reminders", "body": "Optional reminders at the time you choose, scheduled on this device. Your data never leaves your phone." }
+  ],
+  "encouragement": {
+    "none": ["A fresh day. Pick one habit and start there.", "Every streak starts with day one.", "Small wins add up. Let’s go."],
+    "some": ["Nice momentum, keep going!", "You’re on your way today.", "One more and you’re building something great."],
+    "all": ["Perfect day! Every habit done. 🎉", "All done. Your future self thanks you.", "100% today. Enjoy that feeling!"]
+  },
+  "templates": [
+    { "title": "Read", "icon": "book", "color": "#8B5CF6", "target": 10, "unit": "pages" },
+    { "title": "Drink water", "icon": "water", "color": "#0EA5E9", "target": 8, "unit": "glasses" },
+    { "title": "Exercise", "icon": "barbell", "color": "#EF4444", "target": 1, "unit": "" },
+    { "title": "Meditate", "icon": "leaf", "color": "#10B981", "target": 1, "unit": "" },
+    { "title": "Walk", "icon": "walk", "color": "#F59E0B", "target": 8000, "unit": "steps" },
+    { "title": "Journal", "icon": "create", "color": "#EC4899", "target": 1, "unit": "" }
+  ]
+}
